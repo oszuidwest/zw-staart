@@ -250,7 +250,9 @@ function zw_staart_settings_page() {
 				<tr>
 					<th scope="row">Koptekst leestips</th>
 					<td>
-						<input type="text" name="zw_staart_settings[top_posts][heading]" value="<?php echo esc_attr( $top_posts_heading ); ?>" class="regular-text" placeholder="<?php echo esc_attr( ZW_STAART_DEFAULT_HEADING ); ?>" />
+						<input type="text" name="zw_staart_settings[top_posts][heading]"
+							value="<?php echo esc_attr( $top_posts_heading ); ?>" class="regular-text"
+							placeholder="<?php echo esc_attr( ZW_STAART_DEFAULT_HEADING ); ?>" />
 					</td>
 				</tr>
 				<tr>
@@ -289,25 +291,30 @@ function zw_staart_settings_page() {
 				<tr>
 					<th scope="row">API-sleutel</th>
 					<td>
-						<input type="password" name="zw_staart_settings[plausible][api_key]" value="<?php echo esc_attr( $plausible_api_key ); ?>" class="regular-text" autocomplete="off" />
+						<input type="password" name="zw_staart_settings[plausible][api_key]"
+							value="<?php echo esc_attr( $plausible_api_key ); ?>" class="regular-text" autocomplete="off" />
 					</td>
 				</tr>
 				<tr>
 					<th scope="row">Site-ID</th>
 					<td>
-						<input type="text" name="zw_staart_settings[plausible][site_id]" value="<?php echo esc_attr( $plausible_site_id ); ?>" class="regular-text" placeholder="zuidwestupdate.nl" />
+						<input type="text" name="zw_staart_settings[plausible][site_id]"
+							value="<?php echo esc_attr( $plausible_site_id ); ?>" class="regular-text" placeholder="zuidwestupdate.nl" />
 					</td>
 				</tr>
 				<tr>
 					<th scope="row">API-endpoint</th>
 					<td>
-						<input type="url" name="zw_staart_settings[plausible][endpoint]" value="<?php echo esc_attr( $plausible_endpoint ); ?>" class="large-text" placeholder="https://stats.zuidwesttv.nl/api/v2/query" />
+						<input type="url" name="zw_staart_settings[plausible][endpoint]"
+							value="<?php echo esc_attr( $plausible_endpoint ); ?>" class="large-text"
+							placeholder="https://stats.zuidwesttv.nl/api/v2/query" />
 					</td>
 				</tr>
 				<tr>
 					<th scope="row">Aantal dagen</th>
 					<td>
-						<input type="number" name="zw_staart_settings[plausible][days]" value="<?php echo esc_attr( $plausible_days ); ?>" min="1" max="30" class="small-text" />
+						<input type="number" name="zw_staart_settings[plausible][days]"
+							value="<?php echo esc_attr( $plausible_days ); ?>" min="1" max="30" class="small-text" />
 						<p class="description">Leestips zijn maximaal zoveel dagen oud; nieuwere artikelen wegen zwaarder (standaard: 5)</p>
 					</td>
 				</tr>
