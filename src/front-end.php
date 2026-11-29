@@ -73,7 +73,8 @@ function zw_staart_top_posts_list() {
 					$post_title     = get_the_title( $post_id );
 				?>
 				<li class="zw-staart-top-post-item" data-post-id="<?php echo absint( $post_id ); ?>" style="margin-bottom: 10px;">
-					<a href="<?php echo esc_url( $post_permalink . '?utm_source=recirculatie' ); ?>" class="plausible-event-name=Recirculatie+Artikel" style="text-decoration: none;">
+					<a href="<?php echo esc_url( $post_permalink . '?utm_source=recirculatie' ); ?>"
+						class="plausible-event-name=Recirculatie+Artikel" style="text-decoration: none;">
 						<?php echo esc_html( $post_title ); ?>
 					</a>
 				</li>
