@@ -57,7 +57,7 @@ Configureer de verbinding met Plausible Analytics:
 ### Personalisatie
 - De plugin onthoudt welke artikelen een bezoeker heeft gelezen via een cookie (`zw_staart_visited_posts`, 7 dagen geldig, maximaal 100 artikelen)
 - Alleen ongelezen artikelen worden getoond in de leestips
-- Het huidige artikel en dossier-artikelen worden automatisch uitgesloten
+- Het huidige artikel wordt automatisch uitgesloten. Dossier-artikelen kunnen wel een leestip zijn; op een dossier-artikel zelf staan geen leestipsblok en geen doorscrollbalk
 - Als er minder dan 5 ongelezen artikelen beschikbaar zijn, wordt het leestips-blok verborgen
 
 ### Techniek
