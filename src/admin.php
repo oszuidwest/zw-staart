@@ -29,8 +29,8 @@ function zw_staart_get_setting( $group, $key, $default_value = '' ) {
  */
 function zw_staart_next_article_modes() {
 	return array(
-		'off'  => 'Uit: iedereen ziet het leestipsblok',
-		'on'   => 'Aan: iedereen ziet onderin een balk met de volgende leestip',
+		'off'  => 'Uit: bezoekers zien het leestipsblok',
+		'on'   => 'Aan: bezoekers zien onderin een balk met de volgende leestip',
 		'test' => 'A/B-test: de helft ziet de balk (variant b), de andere helft het leestipsblok (variant a)',
 	);
 }
@@ -272,6 +272,7 @@ function zw_staart_settings_page() {
 							Het wiel in de balk loopt vol tijdens het lezen; wie doorscrolt tot het einde van de tekst, gaat naar het volgende artikel.
 							Staat de balk aan, dan wordt het leestipsblok onder het artikel verborgen;
 							na sluiten komt het terug als er genoeg ongelezen leestips zijn.
+							Ingelogde gebruikers zien in elke stand geen leestipsblok en geen balk.
 						</p>
 						<p class="description">
 							In de A/B-test wordt elke bezoeker per dag ingedeeld; ingelogde gebruikers doen niet mee.
