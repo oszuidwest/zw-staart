@@ -113,6 +113,12 @@ function zw_staart_top_posts_list() {
 
 			if (displayedTopPostUrls.length < minPostsDisplay) {
 				document.getElementById('zw-staart-top-posts-list').remove();
+				return;
+			}
+
+			// The next article bar can hide the tips, so keep every "Lees ook" link.
+			if (document.querySelector('.zw-staart-next-article')) {
+				return;
 			}
 
 		// Remove duplicate "Lees ook" links.
