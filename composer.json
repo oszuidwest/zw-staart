@@ -7,17 +7,31 @@
         "php": ">=8.4"
     },
     "require-dev": {
-        "squizlabs/php_codesniffer": "^3.11",
-        "wp-coding-standards/wpcs": "^3.1",
         "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.1",
+        "squizlabs/php_codesniffer": "^3.11",
         "szepeviktor/phpstan-wordpress": "^2.0",
-        "phpstan/extension-installer": "^1.4"
+        "wp-coding-standards/wpcs": "^3.1"
     },
     "config": {
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true,
             "phpstan/extension-installer": true
-        }
+        },
+        "platform": {
+            "php": "8.4.1"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "stan": "phpstan analyse --memory-limit=2G",
+        "quality": [
+            "@lint",
+            "@stan"
+        ],
+        "security": "composer audit --locked --no-interaction"
     }
 }
