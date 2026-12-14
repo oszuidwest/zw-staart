@@ -109,7 +109,7 @@ Het script toont per groep de bezoekers, weergaven, doorlezers en snel-terugkome
 
 ## Vereisten
 
-- WordPress 7.0 of hoger
+- WordPress 7.2 of hoger
 - PHP 8.4 of hoger
 - JavaScript voor het filteren van gelezen artikelen en cookie tracking
 - Plausible Analytics account (voor leestips functionaliteit)
